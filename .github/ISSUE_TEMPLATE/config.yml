@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Reportar un problema de seguridad
+    url: https://github.com/Municipalidad-San-Miguel/.github/blob/main/SECURITY.md
+    about: No publiques vulnerabilidades en un issue. Aquí se explica cómo reportarlas en privado.

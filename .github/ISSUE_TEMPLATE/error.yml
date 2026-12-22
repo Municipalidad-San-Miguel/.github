@@ -1,0 +1,39 @@
+name: Reportar un error
+description: Algo no funciona como debería.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Este issue es **público**: no escribas datos personales (números de identificación, direcciones, teléfonos, correos) tuyos ni de otras personas.
+        Si se trata de un problema de seguridad, no lo reportes aquí: sigue la política de seguridad.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Describe el error y dónde lo viste (página, pantalla o archivo).
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Entré a…
+        2. Hice clic en…
+        3. Apareció…
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas que pasara?
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: Navegador o dispositivo
+      placeholder: Por ejemplo, Chrome en Android
+    validations:
+      required: false
