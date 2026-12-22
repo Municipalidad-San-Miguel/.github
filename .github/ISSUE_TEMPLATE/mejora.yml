@@ -1,0 +1,27 @@
+name: Proponer una mejora
+description: Una idea para mejorar el proyecto.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este issue es **público**: no escribas datos personales tuyos ni de otras personas.
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué problema resolvería?
+      description: Cuenta qué te cuesta hoy o qué falta.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Qué propones?
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Otras opciones que consideraste
+    validations:
+      required: false
